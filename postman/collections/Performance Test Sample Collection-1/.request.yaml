@@ -1,0 +1,14 @@
+$kind: http-request
+name: ""
+url: http://127.0.0.1:8000/analytics_by_months/
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"start_date\": \"2024-08-01\",\r
+
+    \    \"end_date\": \"2024-08-05\"\r
+
+    }"
+order: 1000
